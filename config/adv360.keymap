@@ -105,11 +105,11 @@
         keypad {
             display-name = "Kp";
             bindings = <
-&trans  &trans     &trans           &trans  &trans  &trans  &trans                                                         &mo 3   &trans  &kp KP_NUM    &kp KP_EQUAL  &kp KP_DIVIDE  &kp KP_MULTIPLY  &trans
-&trans  &trans     &trans           &trans  &trans  &trans  &trans                                                         &trans  &trans  &kp N7        &kp N8        &kp N9         &kp KP_MINUS     &trans
-&trans  &kp LC(A)  &kp LC(LS(END))  &trans  &trans  &trans  &trans    &kp PRINTSCREEN  &kp LALT      &kp LGUI   &kp RCTRL  &trans  &trans  &kp NUMBER_4  &kp N5        &kp NUMBER_6   &kp KP_PLUS      &trans
-&trans  &trans     &trans           &trans  &trans  &trans                             &kp HOME      &kp PG_UP                     &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3   &trans           &trans
-&trans  &trans     &trans           &trans  &trans          &kp BSPC  &kp DEL          &kp END       &kp PG_DN  &kp ENTER  &kp N0          &trans        &trans        &kp PERIOD     &trans           &mo 2
+&trans  &trans     &trans           &trans  &trans  &trans  &trans                                                             &mo 3          &trans  &kp KP_NUM    &kp KP_EQUAL  &kp KP_DIVIDE  &kp KP_MULTIPLY  &trans
+&trans  &trans     &trans           &trans  &trans  &trans  &kp LC(LEFT)                                                       &kp LC(RIGHT)  &trans  &kp N7        &kp N8        &kp N9         &kp KP_MINUS     &trans
+&trans  &kp LC(A)  &kp LC(LS(END))  &trans  &trans  &trans  &trans        &kp PRINTSCREEN  &kp LALT      &kp LGUI   &kp RCTRL  &trans         &trans  &kp NUMBER_4  &kp N5        &kp NUMBER_6   &kp KP_PLUS      &trans
+&trans  &trans     &trans           &trans  &trans  &trans                                 &kp HOME      &kp PG_UP                            &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3   &trans           &trans
+&trans  &trans     &trans           &trans  &trans          &kp BSPC      &kp DEL          &kp END       &kp PG_DN  &kp ENTER  &kp N0                 &trans        &trans        &kp PERIOD     &trans           &mo 2
             >;
         };
 
